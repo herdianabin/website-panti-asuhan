@@ -80,7 +80,7 @@ const rekeningDonasi = [
     id: "bsi",
     nama: "BANK SYARIAH INDONESIA",
     logo: "/images/bsi.png",
-    nomor: "7006548062",
+    nomor: "7006548061",
     pemilik: "A.N HARAPAN REMAJA",
   },
   {
@@ -258,17 +258,18 @@ export default function Home() {
               <div className="info-panel">
                 <h4>Visi Kami</h4>
                 <p>
-                  Mewujudkan generasi muda yang mandiri, berpendidikan,
-                  berkarakter, dan memiliki masa depan yang lebih baik.
+                  Terbentuknya pribadi yang beriman, berilmu, beramal, dan sejahtera
                 </p>
               </div>
 
               <div className="info-panel cyan">
                 <h4>Misi Kami</h4>
                 <p>
-                  Memberikan pendampingan, pendidikan, pembinaan karakter,
-                  serta kesempatan bagi anak-anak untuk mengembangkan
-                  potensi diri.
+                  • Memberikan layanan kesejahteraan sosial anak secara profesional
+                  
+                </p>
+                <p>
+                  • Melakukan kerjasama dengan instansi pemerintah, organisasi sosial, LSM, dan masyarakat dalam lingkup kesejahteraan sosial
                 </p>
               </div>
             </div>
